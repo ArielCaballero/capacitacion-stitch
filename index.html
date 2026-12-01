@@ -1,0 +1,554 @@
+<!DOCTYPE html><html class="dark" lang="es"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_standard" name="shell-type"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "primary-fixed": "#ffdad5", "on-primary": "#690002", "on-secondary-fixed-variant": "#48416c", "surface-variant": "#353534", "tertiary-container": "#0069cc", "inverse-surface": "#e5e2e1", "on-primary-container": "#ffe7e3", "on-tertiary-container": "#e4ecff", "on-background": "#e5e2e1", "on-secondary": "#312b54", "outline": "#ad8883", "surface-container": "#201f1f", "surface-container-lowest": "#0e0e0e", "on-surface": "#e5e2e1", "surface-tint": "#ffb4a9", "surface-container-low": "#1c1b1b", "on-error-container": "#ffdad6", "secondary": "#cac0f3", "surface-container-high": "#2a2a2a", "on-tertiary-fixed": "#001b3d", "error-container": "#93000a", "on-primary-fixed-variant": "#930005", "inverse-primary": "#c0000a", "surface": "#131313", "outline-variant": "#5d3f3b", "surface-container-highest": "#353534", "tertiary-fixed-dim": "#a9c7ff", "on-tertiary": "#003063", "primary-fixed-dim": "#ffb4a9", "surface-bright": "#3a3939", "primary": "#ffb4a9", "error": "#ffb4ab", "background": "#131313", "on-secondary-container": "#b8afe1", "on-primary-fixed": "#410001", "on-tertiary-fixed-variant": "#00468b", "tertiary-fixed": "#d6e3ff", "on-secondary-fixed": "#1c153d", "surface-dim": "#131313", "secondary-fixed": "#e6deff", "on-error": "#690005", "inverse-on-surface": "#313030", "secondary-container": "#48416c", "primary-container": "#d41414", "secondary-fixed-dim": "#cac0f3", "on-surface-variant": "#e7bdb7", "tertiary": "#a9c7ff" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "gutter": "1rem", "margin-desktop": "2.5rem", "space-xl": "2.5rem", "space-sm": "0.5rem", "gutter-desktop": "1.5rem", "space-lg": "1.5rem", "space-xs": "0.25rem", "margin": "1rem", "space-md": "1rem" }, "fontFamily": { "display-lg": [ "Space Grotesk" ], "headline-md": [ "Space Grotesk" ], "metric-stat": [ "JetBrains Mono" ], "label-badge": [ "JetBrains Mono" ], "body-md": [ "Inter" ], "headline-lg": [ "Space Grotesk" ], "body-sm": [ "Inter" ], "body-lg": [ "Inter" ], "display-lg-mobile": [ "Space Grotesk" ], "headline-sm": [ "Space Grotesk" ], "label-code": [ "JetBrains Mono" ] }, "fontSize": { "display-lg": [ "48px", { "lineHeight": "56px", "fontWeight": "700" } ], "headline-md": [ "22px", { "lineHeight": "28px", "fontWeight": "600" } ], "metric-stat": [ "24px", { "lineHeight": "28px", "fontWeight": "700" } ], "label-badge": [ "11px", { "lineHeight": "14px", "fontWeight": "600" } ], "body-md": [ "14px", { "lineHeight": "20px", "fontWeight": "400" } ], "headline-lg": [ "28px", { "lineHeight": "36px", "fontWeight": "600" } ], "body-sm": [ "12px", { "lineHeight": "16px", "fontWeight": "400" } ], "body-lg": [ "16px", { "lineHeight": "24px", "fontWeight": "400" } ], "display-lg-mobile": [ "32px", { "lineHeight": "40px", "fontWeight": "700" } ], "headline-sm": [ "18px", { "lineHeight": "24px", "fontWeight": "500" } ], "label-code": [ "13px", { "lineHeight": "16px", "fontWeight": "500" } ] } } } };</script></head><body class="bg-surface text-on-surface font-body-md text-body-md antialiased selection:bg-primary-container selection:text-on-primary"><header class="fixed top-0 left-0 right-0 z-50 bg-surface-container-lowest/90 backdrop-blur-md shadow-[0_1px_8px_rgba(0,0,0,0.4)]"><div class="h-16 w-full px-gutter-desktop flex items-center justify-between gap-space-md max-w-7xl mx-auto"><div class="flex items-center gap-space-lg shrink-0"><div class="flex items-center gap-space-sm cursor-pointer group"><span class="font-headline-sm text-headline-sm tracking-tight text-on-surface uppercase">Velox<span class="text-primary-container font-bold">Track</span></span></div><div class="hidden xl:flex items-center"><div class="flex items-center gap-space-xs px-2.5 py-1 bg-surface-container-high rounded-full ring-1 ring-surface-variant shadow-inner"><span class="relative flex h-2 w-2"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary-container opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-primary-container"></span></span><span class="font-label-badge text-[10px] text-primary uppercase tracking-widest pl-1 font-semibold">En Tránsito Activo</span></div></div></div><div class="flex-1 max-w-xl mx-space-md hidden md:block"><form class="relative flex items-center group" onsubmit="event.preventDefault(); window.copyToClipboard ? window.showToast('Buscando telemetría...') : null;"><span class="material-symbols-outlined absolute left-3.5 text-on-surface-variant group-focus-within:text-primary transition-colors text-lg pointer-events-none">search</span><input class="w-full bg-surface-container-low hover:bg-surface-container text-on-surface placeholder:text-on-surface-variant/50 font-label-code text-label-code pl-10 pr-24 py-2 rounded-lg ring-1 ring-outline-variant/40 focus:ring-1 focus:ring-primary-container focus:bg-surface-container transition-all" placeholder="Rastrear número de envío o guía..." type="text"><div class="absolute right-2 flex items-center gap-1"><kbd class="px-1.5 py-0.5 rounded bg-surface-container-highest text-on-surface-variant font-label-code text-[10px] uppercase font-bold tracking-tight pointer-events-none">⌘K</kbd><button aria-label="Buscar guía" class="p-1 text-on-surface-variant hover:text-primary transition-colors rounded hover:bg-surface-container-highest" type="submit"><span class="material-symbols-outlined text-base">arrow_forward</span></button></div></form></div><div class="flex items-center gap-space-md shrink-0"><nav class="hidden lg:flex items-center p-1 bg-surface-container-low rounded-lg ring-1 ring-outline-variant/30 gap-1"><a class="flex items-center gap-1.5 px-3 py-1.5 font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all rounded" data-path="seguimiento-en-vivo" href="./tracker.html"><span class="material-symbols-outlined text-base">explore</span><span>Seguimiento en Vivo</span></a><a class="flex items-center gap-1.5 px-3 py-1.5 font-body-sm text-body-sm bg-surface-container-high text-on-surface font-semibold shadow-inner rounded" data-path="mis-paquetes-historial" href="./index.html"><span class="material-symbols-outlined text-base text-primary">inventory_2</span><span>Mis Paquetes / Historial</span></a></nav><div class="flex items-center gap-space-sm pl-2"><button aria-label="Notificaciones de telemetría" class="relative p-2 text-on-surface-variant hover:text-on-surface transition-colors rounded-lg hover:bg-surface-container-high" type="button"><span class="material-symbols-outlined text-xl">notifications</span><span class="absolute top-1.5 right-1.5 min-w-[16px] h-4 px-1 rounded-full bg-primary-container text-on-primary-container font-label-badge text-[9px] font-bold flex items-center justify-center shadow-sm">3</span></button><div class="flex items-center gap-1.5 cursor-pointer pl-1 py-1 pr-2 rounded-lg hover:bg-surface-container-high transition-colors group"><div class="ring-1 ring-secondary-container rounded-full p-0.5 group-hover:ring-primary transition-all shrink-0"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9cDvh6kNH5e2grhpeT0ANVcntO24wTFoG1eiG-saYJenjh-935zDt1COZM-hSIFfJbPhrrsZGkupDSg8aSIaRdss0zQpkNWeeM596llk-DkjMuIusRyGbhIoPhskt6_aj3j8w8UeMokLvOfUNN2m_n9YoPxqsGBVCxijSciglk0LGVGJCQH8cMlcYs6-XqFtwcDu_PSxmKq7xE_IgdJioapcIGpqAHN2UOZmThfvI"></div><span class="material-symbols-outlined text-on-surface-variant text-base group-hover:text-on-surface transition-colors">arrow_drop_down</span></div></div></div></div></header><main class="w-full pt-16 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<!-- Toast Notification Stack for UI feedback -->
+<div class="fixed bottom-6 right-6 z-50 transform transition-all duration-300 pointer-events-none bg-surface-container-high text-on-surface px-space-md py-space-sm rounded-lg shadow-2xl flex items-center gap-space-sm translate-y-20 opacity-0" id="toast-banner">
+<span class="material-symbols-outlined text-primary text-xl">check_circle</span>
+<span class="font-label-code text-label-code" id="toast-msg">Cargando bitácora completa de telemetría: VLX-7530-DE</span>
+</div>
+<!-- Modal Desplegable: Rastrear Nuevo Paquete -->
+<div class="fixed inset-0 z-50 items-center justify-center bg-surface-container-lowest/80 backdrop-blur-sm p-4 hidden" id="modal-track">
+<div class="w-full max-w-lg bg-surface-container-low rounded-xl p-space-lg shadow-2xl relative">
+<div class="flex items-center justify-between pb-space-md">
+<div class="flex items-center gap-space-sm">
+<div class="w-8 h-8 rounded bg-primary-container/20 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-lg">radar</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Vincular Nueva Guía</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Sincronización telemática instantánea</p>
+</div>
+</div>
+<button aria-label="Cerrar modal" class="p-space-xs text-on-surface-variant hover:text-on-surface transition-colors rounded hover:bg-surface-container" id="btn-close-modal" type="button">
+<span class="material-symbols-outlined text-xl">close</span>
+</button>
+</div>
+<form class="mt-space-md space-y-space-md" id="track-form" onsubmit="event.preventDefault(); window.submitNewTrack();">
+<div>
+<label class="block font-label-badge text-label-badge uppercase tracking-wider text-on-surface-variant mb-1">Identificador de Seguimiento (AWB / Guía)</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-3 text-on-surface-variant text-lg">pin</span>
+<input class="w-full bg-surface-container text-on-surface font-label-code text-label-code pl-10 pr-4 py-2.5 rounded focus:outline-none focus:ring-1 focus:ring-primary-container transition-all uppercase placeholder:normal-case placeholder:text-on-surface-variant/40" id="input-new-code" placeholder="Ej. VLX-4912-US" required="" type="text">
+</div>
+</div>
+<div>
+<label class="block font-label-badge text-label-badge uppercase tracking-wider text-on-surface-variant mb-1">Etiqueta Personalizada (Opcional)</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-3 text-on-surface-variant text-lg">label</span>
+<input class="w-full bg-surface-container text-on-surface font-body-md text-body-md pl-10 pr-4 py-2.5 rounded focus:outline-none focus:ring-1 focus:ring-primary-container transition-all placeholder:text-on-surface-variant/40" id="input-new-label" placeholder="Ej. Lente Fotográfico 50mm" type="text">
+</div>
+</div>
+<div class="p-space-sm rounded bg-surface-container/60 flex items-start gap-space-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary text-base mt-0.5">info</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">La suscripción telemática enviará pulsos satelitales en vivo cuando la unidad se encuentre a menos de 5 km del destino.</p>
+</div>
+<div class="flex items-center justify-end gap-space-sm pt-space-sm">
+<button class="px-space-md py-2 text-on-surface-variant hover:text-on-surface font-label-code text-label-code transition-colors rounded" id="btn-cancel-modal" type="button">
+            Cancelar
+          </button>
+<button class="px-space-lg py-2.5 bg-primary-container text-on-primary-container hover:bg-inverse-primary transition-all font-label-code text-label-code uppercase tracking-wider rounded font-semibold shadow-lg shadow-primary-container/20 active:scale-95" type="submit">
+            Iniciar Rastreo
+          </button>
+</div>
+</form>
+</div>
+</div>
+<!-- Contenedor Central con Disciplina de Grilla & Márgenes -->
+<div class="w-full max-w-7xl mx-auto px-gutter sm:px-gutter-desktop py-space-lg flex flex-col gap-space-xl">
+<!-- 1. Encabezado de Sección y KPIs -->
+
+<!-- 2. Barra de Herramientas, Filtros & Búsqueda -->
+<section class="flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-space-md bg-surface-container-low p-space-sm rounded-xl">
+<!-- Filtros Pills -->
+<div class="flex items-center gap-1.5 overflow-x-auto pb-1 lg:pb-0 scrollbar-none" id="filter-tabs">
+<button class="filter-btn px-space-md py-1.5 rounded-lg font-label-badge text-label-badge uppercase tracking-wider transition-all whitespace-nowrap active bg-surface-container-high text-on-surface shadow-inner" data-filter="all">
+          Todos (7)
+        </button>
+<button class="filter-btn px-space-md py-1.5 rounded-lg hover:text-on-surface hover:bg-surface-container font-label-badge text-label-badge uppercase tracking-wider transition-all whitespace-nowrap flex items-center gap-1 text-on-surface-variant" data-filter="transit">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span>
+          En Curso (1)
+        </button>
+<button class="filter-btn px-space-md py-1.5 rounded-lg hover:text-on-surface hover:bg-surface-container font-label-badge text-label-badge uppercase tracking-wider transition-all whitespace-nowrap text-on-surface-variant" data-filter="delivered">
+          Entregados (5)
+        </button>
+<button class="filter-btn px-space-md py-1.5 rounded-lg hover:text-on-surface hover:bg-surface-container font-label-badge text-label-badge uppercase tracking-wider transition-all whitespace-nowrap text-on-surface-variant" data-filter="issues">
+          Devoluciones / Incidentes (1)
+        </button>
+</div>
+<!-- Barra de Búsqueda Rápida y Ordenación -->
+<div class="flex items-center gap-space-sm flex-1 lg:max-w-md justify-end">
+<div class="relative w-full max-w-xs">
+<span class="material-symbols-outlined absolute left-3 top-2.5 text-on-surface-variant text-base pointer-events-none">filter_list</span>
+<input class="w-full bg-surface-container text-on-surface placeholder:text-on-surface-variant/50 font-label-code text-label-code pl-9 pr-14 py-2 rounded focus:outline-none focus:ring-1 focus:ring-primary-container transition-all" id="package-search-input" placeholder="Filtrar por código o tienda..." type="text">
+<span class="absolute right-2.5 top-2 px-1.5 py-0.5 rounded bg-surface-container-highest text-on-surface-variant font-label-code text-[10px] uppercase font-bold tracking-tight">⌘K</span>
+</div>
+<div class="relative">
+<select aria-label="Ordenar listado de envíos" class="appearance-none bg-surface-container text-on-surface font-label-code text-label-code pl-3 pr-8 py-2 rounded focus:outline-none focus:ring-1 focus:ring-primary-container cursor-pointer transition-all" id="sort-select">
+<option value="recent">Más recientes primero</option>
+<option value="delivery-date">Fecha de entrega</option>
+<option value="weight">Peso telemétrico</option>
+</select>
+<span class="material-symbols-outlined absolute right-2 top-2.5 text-on-surface-variant pointer-events-none text-base">expand_more</span>
+</div>
+</div>
+</section>
+<!-- 3. Lista / Tabla Visual de Paquetes -->
+<main class="flex flex-col gap-space-lg">
+<!-- ITEM DESTACADO: Paquete Activo 'VLX-9482-ES' -->
+<article class="package-card relative bg-surface-container-low rounded-xl p-space-md md:p-space-lg shadow-xl overflow-hidden transition-all group" data-status="transit">
+<!-- Glow especular de radar -->
+<div class="absolute top-0 right-0 w-96 h-96 bg-primary-container/10 rounded-full blur-3xl pointer-events-none"></div>
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md relative z-10">
+<!-- Metadatos de Cabecera del Paquete -->
+<div class="flex items-start gap-space-md">
+<div class="w-14 h-14 rounded-xl bg-surface-container-highest/80 flex items-center justify-center shrink-0 shadow-inner group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-primary text-3xl animate-bounce">local_shipping</span>
+</div>
+<div class="space-y-1">
+<div class="flex flex-wrap items-center gap-space-xs">
+<!-- Badge Pulsante -->
+<div class="inline-flex items-center gap-1.5 px-space-xs py-0.5 rounded-full bg-primary-container/20 shadow-[0_0_12px_rgba(212,20,20,0.45)]">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary-container opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-primary-container"></span>
+</span>
+<span class="font-label-badge text-label-badge text-primary uppercase font-bold tracking-wider">En Reparto Activo</span>
+</div>
+<span class="font-label-code text-label-code text-on-surface-variant">Ruta Urbana S-12</span>
+</div>
+<div class="flex items-center gap-space-sm pt-0.5">
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold">
+                  VLX-9482-ES
+                </h2>
+<button class="p-1 text-on-surface-variant hover:text-on-surface transition-colors rounded hover:bg-surface-container" onclick="window.copyToClipboard('VLX-9482-ES')" title="Copiar código de rastreo">
+<span class="material-symbols-outlined text-sm">content_copy</span>
+</button>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Estación de Trabajo Portátil Precision 16" • <span class="text-on-surface font-medium">Dell Tech Store</span>
+</p>
+</div>
+</div>
+<!-- Métricas de ETA y Acción Primaria -->
+<div class="flex flex-col sm:flex-row lg:flex-col xl:flex-row items-start sm:items-center lg:items-end xl:items-center gap-space-md">
+<div class="bg-surface-container px-space-md py-space-xs rounded-lg text-left sm:text-right lg:text-left xl:text-right">
+<span class="font-label-badge text-label-badge text-on-surface-variant uppercase tracking-wider block">Entrega Estimada</span>
+<span class="font-metric-stat text-metric-stat text-primary font-bold">Hoy, 17:45</span>
+</div>
+<a class="inline-flex items-center gap-space-xs px-space-md py-2.5 bg-primary-container text-on-primary-container hover:bg-inverse-primary transition-all font-label-code text-label-code uppercase tracking-wider rounded font-semibold shadow-[0_0_12px_rgba(212,20,20,0.4)] active:scale-95 whitespace-nowrap" href="#">
+<span class="material-symbols-outlined text-lg">explore</span>
+<span>Ver en Vivo en el Mapa</span>
+</a>
+</div>
+</div>
+<!-- Barra de Progreso Telemétrico de Ruta (82%) -->
+<div class="mt-space-lg pt-space-md bg-surface-container-low/50 relative z-10">
+<div class="flex items-center justify-between text-on-surface-variant mb-2">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-badge text-label-badge uppercase tracking-wider text-on-surface">Progreso del trayecto</span>
+<span class="font-label-code text-label-code text-primary font-bold">82% Completado</span>
+</div>
+<span class="font-label-code text-label-code text-on-surface-variant hidden sm:inline">Último punto: Sector Financiero Norte (Hace 6 min)</span>
+</div>
+<div class="w-full h-2 bg-surface-container-highest rounded-full overflow-hidden p-0.5">
+<div class="h-full bg-primary-container rounded-full relative transition-all duration-1000 shadow-[0_0_10px_rgba(212,20,20,0.8)]" style="width: 82%;">
+<span class="absolute right-0 top-0 bottom-0 w-2 bg-white/70 rounded-full animate-pulse"></span>
+</div>
+</div>
+<div class="grid grid-cols-4 mt-space-sm font-label-code text-[11px] text-on-surface-variant text-center">
+<span class="text-left text-on-surface font-semibold">Salida Hub Central</span>
+<span>Tránsito Autovía</span>
+<span class="text-primary font-semibold">Última Milla</span>
+<span class="text-right text-on-surface-variant/50">Destino Final</span>
+</div>
+</div>
+</article>
+<!-- HISTORIAL DE ENVÍOS ANTERIORES -->
+<div class="flex flex-col gap-space-sm" id="package-list">
+<div class="flex items-center justify-between px-space-xs pt-space-sm text-on-surface-variant font-label-badge text-label-badge uppercase tracking-wider">
+<span>Envíos Recientes &amp; Concluidos</span>
+<span>4 Registros Archivados</span>
+</div>
+<!-- Item 1: VLX-8104-ES (Monitor Gaming) -->
+<article class="package-card bg-surface-container-low hover:bg-surface-container rounded-xl p-space-md transition-all flex flex-col md:flex-row md:items-center justify-between gap-space-md group" data-status="delivered">
+<div class="flex items-start gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center shrink-0 text-secondary group-hover:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined text-xl">tv</span>
+</div>
+<div class="space-y-0.5">
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="px-2 py-0.5 rounded font-label-badge text-label-badge uppercase tracking-wider bg-secondary-container/40 text-secondary font-semibold">
+                  Entregado
+                </span>
+<span class="font-label-code text-label-code text-on-surface-variant text-xs">Firmado en Recepción</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold">VLX-8104-ES</h3>
+<button class="p-1 text-on-surface-variant hover:text-on-surface transition-colors rounded" onclick="window.copyToClipboard('VLX-8104-ES')" title="Copiar código">
+<span class="material-symbols-outlined text-xs">content_copy</span>
+</button>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Monitor Gaming 27" QHD 165Hz • <span class="text-on-surface">PC Componentes Express</span>
+</p>
+</div>
+</div>
+<div class="flex items-center justify-between md:justify-end gap-space-lg pt-space-xs md:pt-0">
+<div class="text-left md:text-right">
+<span class="font-label-badge text-label-badge text-on-surface-variant uppercase tracking-wider block">Fecha Efectiva</span>
+<span class="font-label-code text-label-code text-on-surface font-medium">12 May 2025 • 11:20</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<button class="px-space-md py-2 rounded bg-surface-container-high hover:bg-secondary-container text-on-surface font-label-code text-label-code transition-colors flex items-center gap-1.5 whitespace-nowrap shadow-sm" onclick="window.openReceipt('VLX-8104-ES')">
+<span class="material-symbols-outlined text-base text-secondary">verified</span>
+<span>Comprobante</span>
+</button>
+<div class="relative inline-block text-left dropdown-parent">
+<button aria-label="Opciones del paquete VLX-8104-ES" class="p-2 text-on-surface-variant hover:text-on-surface rounded hover:bg-surface-container-high transition-colors" onclick="window.toggleDropdown(this)">
+<span class="material-symbols-outlined text-lg">more_vert</span>
+</button>
+<div class="dropdown-menu hidden absolute right-0 mt-2 w-48 bg-surface-container-high rounded-lg shadow-xl py-1 z-30 font-body-sm text-body-sm text-on-surface">
+<a class="flex items-center gap-2 px-4 py-2 hover:bg-surface-container text-on-surface" href="#"><span class="material-symbols-outlined text-base">star</span> Calificar entrega</a>
+<a class="flex items-center gap-2 px-4 py-2 hover:bg-surface-container text-on-surface" href="#"><span class="material-symbols-outlined text-base">receipt_long</span> Descargar factura</a>
+<a class="flex items-center gap-2 px-4 py-2 hover:bg-error-container text-error" href="#"><span class="material-symbols-outlined text-base">report</span> Reportar problema</a>
+</div>
+</div>
+</div>
+</div>
+</article>
+<!-- Item 2: VLX-7921-FR (Ropa Deportiva) -->
+<article class="package-card bg-surface-container-low hover:bg-surface-container rounded-xl p-space-md transition-all flex flex-col md:flex-row md:items-center justify-between gap-space-md group" data-status="delivered">
+<div class="flex items-start gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center shrink-0 text-secondary group-hover:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined text-xl">apparel</span>
+</div>
+<div class="space-y-0.5">
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="px-2 py-0.5 rounded font-label-badge text-label-badge uppercase tracking-wider bg-secondary-container/40 text-secondary font-semibold">
+                  Entregado
+                </span>
+<span class="font-label-code text-label-code text-on-surface-variant text-xs">Entregado en Buzón Seguro</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold">VLX-7921-FR</h3>
+<button class="p-1 text-on-surface-variant hover:text-on-surface transition-colors rounded" onclick="window.copyToClipboard('VLX-7921-FR')" title="Copiar código">
+<span class="material-symbols-outlined text-xs">content_copy</span>
+</button>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Ropa deportiva &amp; zapatillas pro • <span class="text-on-surface">Nike Flagship Paris</span>
+</p>
+</div>
+</div>
+<div class="flex items-center justify-between md:justify-end gap-space-lg pt-space-xs md:pt-0">
+<div class="text-left md:text-right">
+<span class="font-label-badge text-label-badge text-on-surface-variant uppercase tracking-wider block">Fecha Efectiva</span>
+<span class="font-label-code text-label-code text-on-surface font-medium">28 Abr 2025 • 16:40</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<button class="px-space-md py-2 rounded bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-code text-label-code transition-colors flex items-center gap-1.5 whitespace-nowrap" onclick="window.showDetails('VLX-7921-FR')">
+<span>Ver detalles</span>
+<span class="material-symbols-outlined text-base">chevron_right</span>
+</button>
+<div class="relative inline-block text-left dropdown-parent">
+<button aria-label="Opciones del paquete VLX-7921-FR" class="p-2 text-on-surface-variant hover:text-on-surface rounded hover:bg-surface-container-high transition-colors" onclick="window.toggleDropdown(this)">
+<span class="material-symbols-outlined text-lg">more_vert</span>
+</button>
+<div class="dropdown-menu hidden absolute right-0 mt-2 w-48 bg-surface-container-high rounded-lg shadow-xl py-1 z-30 font-body-sm text-body-sm text-on-surface">
+<a class="flex items-center gap-2 px-4 py-2 hover:bg-surface-container text-on-surface" href="#"><span class="material-symbols-outlined text-base">star</span> Calificar entrega</a>
+<a class="flex items-center gap-2 px-4 py-2 hover:bg-surface-container text-on-surface" href="#"><span class="material-symbols-outlined text-base">receipt_long</span> Descargar factura</a>
+<a class="flex items-center gap-2 px-4 py-2 hover:bg-error-container text-error" href="#"><span class="material-symbols-outlined text-base">report</span> Reportar problema</a>
+</div>
+</div>
+</div>
+</div>
+</article>
+<!-- Item 3: VLX-7530-DE (Teclado Mecánico) -->
+<article class="package-card bg-surface-container-low hover:bg-surface-container rounded-xl p-space-md transition-all flex flex-col md:flex-row md:items-center justify-between gap-space-md group" data-status="delivered">
+<div class="flex items-start gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center shrink-0 text-secondary group-hover:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined text-xl">keyboard</span>
+</div>
+<div class="space-y-0.5">
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="px-2 py-0.5 rounded font-label-badge text-label-badge uppercase tracking-wider bg-secondary-container/40 text-secondary font-semibold">
+                  Entregado
+                </span>
+<span class="font-label-code text-label-code text-on-surface-variant text-xs">Firmado por Conserjería</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold">VLX-7530-DE</h3>
+<button class="p-1 text-on-surface-variant hover:text-on-surface transition-colors rounded" onclick="window.copyToClipboard('VLX-7530-DE')" title="Copiar código">
+<span class="material-symbols-outlined text-xs">content_copy</span>
+</button>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Teclado mecánico ergonómico Split • <span class="text-on-surface">Keychron Direct Berlin</span>
+</p>
+</div>
+</div>
+<div class="flex items-center justify-between md:justify-end gap-space-lg pt-space-xs md:pt-0">
+<div class="text-left md:text-right">
+<span class="font-label-badge text-label-badge text-on-surface-variant uppercase tracking-wider block">Fecha Efectiva</span>
+<span class="font-label-code text-label-code text-on-surface font-medium">15 Abr 2025 • 09:15</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<button class="px-space-md py-2 rounded bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-code text-label-code transition-colors flex items-center gap-1.5 whitespace-nowrap" onclick="window.showDetails('VLX-7530-DE')">
+<span>Ver detalles</span>
+<span class="material-symbols-outlined text-base">chevron_right</span>
+</button>
+<div class="relative inline-block text-left dropdown-parent">
+<button aria-label="Opciones del paquete VLX-7530-DE" class="p-2 text-on-surface-variant hover:text-on-surface rounded hover:bg-surface-container-high transition-colors" onclick="window.toggleDropdown(this)">
+<span class="material-symbols-outlined text-lg">more_vert</span>
+</button>
+<div class="dropdown-menu hidden absolute right-0 mt-2 w-48 bg-surface-container-high rounded-lg shadow-xl py-1 z-30 font-body-sm text-body-sm text-on-surface">
+<a class="flex items-center gap-2 px-4 py-2 hover:bg-surface-container text-on-surface" href="#"><span class="material-symbols-outlined text-base">star</span> Calificar entrega</a>
+<a class="flex items-center gap-2 px-4 py-2 hover:bg-surface-container text-on-surface" href="#"><span class="material-symbols-outlined text-base">receipt_long</span> Descargar factura</a>
+<a class="flex items-center gap-2 px-4 py-2 hover:bg-error-container text-error" href="#"><span class="material-symbols-outlined text-base">report</span> Reportar problema</a>
+</div>
+</div>
+</div>
+</div>
+</article>
+<!-- Item 4: VLX-6892-ES (Componentes Hardware) -->
+<article class="package-card bg-surface-container-low hover:bg-surface-container rounded-xl p-space-md transition-all flex flex-col md:flex-row md:items-center justify-between gap-space-md group" data-status="delivered">
+<div class="flex items-start gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center shrink-0 text-secondary group-hover:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined text-xl">memory</span>
+</div>
+<div class="space-y-0.5">
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="px-2 py-0.5 rounded font-label-badge text-label-badge uppercase tracking-wider bg-secondary-container/40 text-secondary font-semibold">
+                  Entregado
+                </span>
+<span class="font-label-code text-label-code text-on-surface-variant text-xs">Entregado al Titular</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold">VLX-6892-ES</h3>
+<button class="p-1 text-on-surface-variant hover:text-on-surface transition-colors rounded" onclick="window.copyToClipboard('VLX-6892-ES')" title="Copiar código">
+<span class="material-symbols-outlined text-xs">content_copy</span>
+</button>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Componentes hardware SSD NVMe 2TB • <span class="text-on-surface">Amazon ES Hub</span>
+</p>
+</div>
+</div>
+<div class="flex items-center justify-between md:justify-end gap-space-lg pt-space-xs md:pt-0">
+<div class="text-left md:text-right">
+<span class="font-label-badge text-label-badge text-on-surface-variant uppercase tracking-wider block">Fecha Efectiva</span>
+<span class="font-label-code text-label-code text-on-surface font-medium">02 Abr 2025 • 18:30</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<button class="px-space-md py-2 rounded bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-code text-label-code transition-colors flex items-center gap-1.5 whitespace-nowrap" onclick="window.showDetails('VLX-6892-ES')">
+<span>Ver detalles</span>
+<span class="material-symbols-outlined text-base">chevron_right</span>
+</button>
+<div class="relative inline-block text-left dropdown-parent">
+<button aria-label="Opciones del paquete VLX-6892-ES" class="p-2 text-on-surface-variant hover:text-on-surface rounded hover:bg-surface-container-high transition-colors" onclick="window.toggleDropdown(this)">
+<span class="material-symbols-outlined text-lg">more_vert</span>
+</button>
+<div class="dropdown-menu hidden absolute right-0 mt-2 w-48 bg-surface-container-high rounded-lg shadow-xl py-1 z-30 font-body-sm text-body-sm text-on-surface">
+<a class="flex items-center gap-2 px-4 py-2 hover:bg-surface-container text-on-surface" href="#"><span class="material-symbols-outlined text-base">star</span> Calificar entrega</a>
+<a class="flex items-center gap-2 px-4 py-2 hover:bg-surface-container text-on-surface" href="#"><span class="material-symbols-outlined text-base">receipt_long</span> Descargar factura</a>
+<a class="flex items-center gap-2 px-4 py-2 hover:bg-error-container text-error" href="#"><span class="material-symbols-outlined text-base">report</span> Reportar problema</a>
+</div>
+</div>
+</div>
+</div>
+</article>
+<!-- Item 5 (Incidencia Oculta/Filtro): VLX-5120-UK -->
+<article class="package-card bg-surface-container-low hover:bg-surface-container rounded-xl p-space-md transition-all flex flex-col md:flex-row md:items-center justify-between gap-space-md group" data-status="issues">
+<div class="flex items-start gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center shrink-0 text-error group-hover:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined text-xl">warning</span>
+</div>
+<div class="space-y-0.5">
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="px-2 py-0.5 rounded font-label-badge text-label-badge uppercase tracking-wider bg-error-container text-on-error font-semibold">
+                  Retención Aduanera
+                </span>
+<span class="font-label-code text-label-code text-error text-xs">Acción requerida del destinatario</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold">VLX-5120-UK</h3>
+<button class="p-1 text-on-surface-variant hover:text-on-surface transition-colors rounded" onclick="window.copyToClipboard('VLX-5120-UK')" title="Copiar código">
+<span class="material-symbols-outlined text-xs">content_copy</span>
+</button>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Set de Herramientas de Precisión • <span class="text-on-surface">iFixit EU Logistics</span>
+</p>
+</div>
+</div>
+<div class="flex items-center justify-between md:justify-end gap-space-lg pt-space-xs md:pt-0">
+<div class="text-left md:text-right">
+<span class="font-label-badge text-label-badge text-on-surface-variant uppercase tracking-wider block">Incidencia Registrada</span>
+<span class="font-label-code text-label-code text-error font-medium">18 Mar 2025 • 14:02</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<button class="px-space-md py-2 rounded bg-error-container hover:bg-error text-on-error font-label-code text-label-code uppercase tracking-wider transition-colors flex items-center gap-1.5 whitespace-nowrap font-semibold" onclick="alert('Abriendo resolución de DUA para VLX-5120-UK...')">
+<span>Resolver DUA</span>
+<span class="material-symbols-outlined text-base">arrow_forward</span>
+</button>
+</div>
+</div>
+</article>
+</div>
+<!-- Paginación Minimalista / Cargar Envíos Anteriores -->
+<div class="flex flex-col sm:flex-row items-center justify-between gap-space-md pt-space-md">
+<span class="font-label-code text-label-code text-on-surface-variant">
+          Mostrando 5 de 7 envíos registrados en el último trimestre
+        </span>
+<button class="w-full sm:w-auto px-space-xl py-2.5 bg-surface-container-low hover:bg-surface-container text-on-surface font-label-code text-label-code uppercase tracking-wider rounded transition-all flex items-center justify-center gap-space-xs shadow-sm hover:shadow-md" id="btn-load-more" type="button">
+<span class="material-symbols-outlined text-lg">history</span>
+<span>Cargar Envíos Anteriores (2024)</span>
+</button>
+</div>
+</main>
+</div>
+</div>
+<script>
+  // UI Toast helper
+  window.showToast = function(msg) {
+    const toast = document.getElementById('toast-banner');
+    const toastMsg = document.getElementById('toast-msg');
+    if (!toast || !toastMsg) return;
+    toastMsg.textContent = msg;
+    toast.classList.remove('translate-y-20', 'opacity-0');
+    toast.classList.add('translate-y-0', 'opacity-100');
+    setTimeout(() => {
+      toast.classList.add('translate-y-20', 'opacity-0');
+      toast.classList.remove('translate-y-0', 'opacity-100');
+    }, 2800);
+  };
+
+  // Copiar código al portapapeles
+  window.copyToClipboard = function(text) {
+    if (navigator.clipboard) {
+      navigator.clipboard.writeText(text).then(() => {
+        window.showToast('Guía ' + text + ' copiada al portapapeles');
+      });
+    } else {
+      window.showToast('Código copiado: ' + text);
+    }
+  };
+
+  // Control del modal de rastreo
+  const modalTrack = document.getElementById('modal-track');
+  const btnOpenTrack = document.getElementById('btn-open-track');
+  const btnCloseModal = document.getElementById('btn-close-modal');
+  const btnCancelModal = document.getElementById('btn-cancel-modal');
+
+  function openModal() {
+    modalTrack.classList.remove('hidden');
+    modalTrack.classList.add('flex');
+    setTimeout(() => document.getElementById('input-new-code').focus(), 50);
+  }
+
+  function closeModal() {
+    modalTrack.classList.add('hidden');
+    modalTrack.classList.remove('flex');
+  }
+
+  btnOpenTrack?.addEventListener('click', openModal);
+  btnCloseModal?.addEventListener('click', closeModal);
+  btnCancelModal?.addEventListener('click', closeModal);
+
+  window.submitNewTrack = function() {
+    const code = document.getElementById('input-new-code').value.trim();
+    if (code) {
+      closeModal();
+      window.showToast('Guía ' + code + ' vinculada con éxito. Inicializando telemetría.');
+      document.getElementById('input-new-code').value = '';
+      document.getElementById('input-new-label').value = '';
+    }
+  };
+
+  // Atajo de teclado (CMD+K / CTRL+K) para búsqueda
+  window.addEventListener('keydown', (e) => {
+    if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+      e.preventDefault();
+      document.getElementById('package-search-input')?.focus();
+    }
+    if (e.key === 'Escape' && !modalTrack.classList.contains('hidden')) {
+      closeModal();
+    }
+  });
+
+  // Filtros de pestañas
+  const filterBtns = document.querySelectorAll('.filter-btn');
+  const packageCards = document.querySelectorAll('.package-card');
+
+  filterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      filterBtns.forEach(b => {
+        b.classList.remove('bg-surface-container-high', 'text-on-surface', 'shadow-inner');
+        b.classList.add('text-on-surface-variant');
+      });
+      btn.classList.add('bg-surface-container-high', 'text-on-surface', 'shadow-inner');
+      btn.classList.remove('text-on-surface-variant');
+
+      const filter = btn.getAttribute('data-filter');
+      packageCards.forEach(card => {
+        const status = card.getAttribute('data-status');
+        if (filter === 'all' || status === filter) {
+          card.style.display = '';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    });
+  });
+
+  // Buscador interactivo en vivo
+  const searchInput = document.getElementById('package-search-input');
+  searchInput?.addEventListener('input', (e) => {
+    const term = e.target.value.toLowerCase();
+    packageCards.forEach(card => {
+      const text = card.textContent.toLowerCase();
+      if (text.includes(term)) {
+        card.style.display = '';
+      } else {
+        card.style.display = 'none';
+      }
+    });
+  });
+
+  // Dropdown de opciones por tarjeta
+  window.toggleDropdown = function(btn) {
+    const parent = btn.closest('.dropdown-parent');
+    const menu = parent.querySelector('.dropdown-menu');
+    document.querySelectorAll('.dropdown-menu').forEach(m => {
+      if (m !== menu) m.classList.add('hidden');
+    });
+    menu.classList.toggle('hidden');
+  };
+
+  // Cerrar dropdown al hacer click fuera
+  document.addEventListener('click', (e) => {
+    if (!e.target.closest('.dropdown-parent')) {
+      document.querySelectorAll('.dropdown-menu').forEach(m => m.classList.add('hidden'));
+    }
+  });
+
+  // Acciones de demostración
+  window.openReceipt = function(code) {
+    window.showToast('Generando recibo criptográfico firmado para ' + code);
+  };
+
+  window.showDetails = function(code) {
+    window.showToast('Cargando bitácora completa de telemetría: ' + code);
+  };
+
+  document.getElementById('btn-load-more')?.addEventListener('click', function() {
+    this.disabled = true;
+    this.innerHTML = '<span class="material-symbols-outlined text-lg animate-spin">refresh</span><span>Sincronizando archivo histórico...</span>';
+    setTimeout(() => {
+      this.disabled = false;
+      this.innerHTML = '<span class="material-symbols-outlined text-lg">check</span><span>Archivo de 2024 Sincronizado</span>';
+      window.showToast('14 registros de envíos de 2024 indexados');
+    }, 1200);
+  });
+</script></main><footer class="w-full bg-surface-container-lowest mt-auto py-space-lg"><div class="w-full px-gutter-desktop flex flex-col md:flex-row items-center justify-between gap-space-md"><div class="flex items-center gap-space-sm"><span class="font-headline-sm text-headline-sm uppercase text-on-surface tracking-wider">VeloxTrack</span><span class="font-label-badge text-label-badge text-on-surface-variant uppercase">Consola de Telemetría v4.8</span></div><div class="flex items-center gap-space-lg text-on-surface-variant font-body-sm text-body-sm"><a class="hover:text-on-surface transition-colors" href="#">Privacidad y Cifrado</a><a class="hover:text-on-surface transition-colors" href="#">API de Rastreo</a><a class="hover:text-on-surface transition-colors" href="#">Centro de Incidentes</a></div><div class="font-label-code text-label-code text-on-surface-variant">© 2024 VeloxTrack Global Logistics.</div></div></footer>
+
+</body></html>
